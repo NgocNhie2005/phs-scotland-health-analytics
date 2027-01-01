@@ -1,5 +1,6 @@
 # The Unbroken Fall: Telling Scotland's Health Story
-
+![The Unbroken Fall Poster](outputs/poster.png)
+[Download Full Poster (PDF)](outputs/poster.pdf)
 ## Introduction
 
 This project is an end-to-end Data Engineering and Data Analytics case study using open datasets from Public Health Scotland (PHS) and National Records of Scotland (NRS). Through a Medallion Architecture ELT pipeline (Bronze, Silver, and Gold layers) built with Python and DuckDB SQL, I investigate why hospital admission rates for falls among adults aged 65+ in Scotland have stayed nearly flat over the past decade while an ageing population and regional disparities turn this into a growing public health challenge.
